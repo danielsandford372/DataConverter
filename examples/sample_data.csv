@@ -1,0 +1,6 @@
+name,age,email,city,department
+John Doe,30,john.doe@example.com,New York,Engineering
+Jane Smith,25,jane.smith@example.com,San Francisco,Marketing
+Bob Johnson,35,bob.johnson@example.com,Chicago,Sales
+Alice Williams,28,alice.williams@example.com,Boston,Engineering
+Charlie Brown,32,charlie.brown@example.com,Seattle,Product

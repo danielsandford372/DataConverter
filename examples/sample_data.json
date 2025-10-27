@@ -1,0 +1,24 @@
+[
+  {
+    "name": "John Doe",
+    "age": 30,
+    "email": "john.doe@example.com",
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001"
+    },
+    "department": "Engineering"
+  },
+  {
+    "name": "Jane Smith",
+    "age": 25,
+    "email": "jane.smith@example.com",
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94101"
+    },
+    "department": "Marketing"
+  }
+]
